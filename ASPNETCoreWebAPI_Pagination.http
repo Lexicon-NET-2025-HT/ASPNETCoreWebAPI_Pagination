@@ -1,0 +1,12 @@
+@ASPNETCoreWebAPI_Pagination_HostAddress = https://localhost:8000
+
+### Hämta alla produkter
+
+GET {{ASPNETCoreWebAPI_Pagination_HostAddress}}/api/products?page=2&pageSize=20
+Accept: application/json
+
+### Hämta produkt baserat på ID
+
+GET {{ASPNETCoreWebAPI_Pagination_HostAddress}}/api/products/1
+Accept: application/json
+
